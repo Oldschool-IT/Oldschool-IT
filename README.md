@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hallo, ich bin Alexander 👋
 
 Ich beschäftige mich mit **KI**, Automatisierung und Python.
